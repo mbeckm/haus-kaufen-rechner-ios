@@ -1,0 +1,538 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000101 /* HausKaufenRechnerIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000201 /* HausKaufenRechnerIOSApp.swift */; };
+		000000000000000000000102 /* AppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000202 /* AppView.swift */; };
+		000000000000000000000103 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000203 /* AppTheme.swift */; };
+		000000000000000000000104 /* HapticClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000204 /* HapticClient.swift */; };
+		000000000000000000000105 /* CalculatorModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000205 /* CalculatorModels.swift */; };
+		000000000000000000000106 /* InvestmentCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000206 /* InvestmentCalculator.swift */; };
+		000000000000000000000107 /* RentEstimate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000207 /* RentEstimate.swift */; };
+		000000000000000000000108 /* InputFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000208 /* InputFlow.swift */; };
+		000000000000000000000109 /* GuidedInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000209 /* GuidedInputView.swift */; };
+		000000000000000000000110 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000210 /* Assets.xcassets */; };
+		000000000000000000000111 /* InvestmentCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000211 /* InvestmentCalculatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000301 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000401;
+			remoteInfo = HausKaufenRechnerIOS;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000201 /* HausKaufenRechnerIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HausKaufenRechnerIOSApp.swift; sourceTree = "<group>"; };
+		000000000000000000000202 /* AppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppView.swift; sourceTree = "<group>"; };
+		000000000000000000000203 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		000000000000000000000204 /* HapticClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticClient.swift; sourceTree = "<group>"; };
+		000000000000000000000205 /* CalculatorModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorModels.swift; sourceTree = "<group>"; };
+		000000000000000000000206 /* InvestmentCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvestmentCalculator.swift; sourceTree = "<group>"; };
+		000000000000000000000207 /* RentEstimate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentEstimate.swift; sourceTree = "<group>"; };
+		000000000000000000000208 /* InputFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputFlow.swift; sourceTree = "<group>"; };
+		000000000000000000000209 /* GuidedInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuidedInputView.swift; sourceTree = "<group>"; };
+		000000000000000000000210 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000211 /* InvestmentCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvestmentCalculatorTests.swift; sourceTree = "<group>"; };
+		000000000000000000000212 /* HausKaufenRechnerIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HausKaufenRechnerIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000213 /* HausKaufenRechnerIOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HausKaufenRechnerIOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000501 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000502 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000600 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000601 /* HausKaufenRechnerIOS */,
+				000000000000000000000602 /* HausKaufenRechnerIOSTests */,
+				000000000000000000000603 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000601 /* HausKaufenRechnerIOS */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000604 /* App */,
+				000000000000000000000605 /* Domain */,
+				000000000000000000000606 /* Features */,
+				000000000000000000000607 /* Shared */,
+				000000000000000000000210 /* Assets.xcassets */,
+			);
+			path = HausKaufenRechnerIOS;
+			sourceTree = "<group>";
+		};
+		000000000000000000000602 /* HausKaufenRechnerIOSTests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000211 /* InvestmentCalculatorTests.swift */,
+			);
+			path = HausKaufenRechnerIOSTests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000603 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000212 /* HausKaufenRechnerIOS.app */,
+				000000000000000000000213 /* HausKaufenRechnerIOSTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000604 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000201 /* HausKaufenRechnerIOSApp.swift */,
+				000000000000000000000202 /* AppView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000605 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000608 /* Calculator */,
+				000000000000000000000609 /* Rent */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		000000000000000000000606 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000610 /* GuidedInput */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		000000000000000000000607 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000611 /* Design */,
+				000000000000000000000612 /* Haptics */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		000000000000000000000608 /* Calculator */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000205 /* CalculatorModels.swift */,
+				000000000000000000000206 /* InvestmentCalculator.swift */,
+			);
+			path = Calculator;
+			sourceTree = "<group>";
+		};
+		000000000000000000000609 /* Rent */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000207 /* RentEstimate.swift */,
+			);
+			path = Rent;
+			sourceTree = "<group>";
+		};
+		000000000000000000000610 /* GuidedInput */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000208 /* InputFlow.swift */,
+				000000000000000000000209 /* GuidedInputView.swift */,
+			);
+			path = GuidedInput;
+			sourceTree = "<group>";
+		};
+		000000000000000000000611 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000203 /* AppTheme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		000000000000000000000612 /* Haptics */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000204 /* HapticClient.swift */,
+			);
+			path = Haptics;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000401 /* HausKaufenRechnerIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000701 /* Build configuration list for PBXNativeTarget "HausKaufenRechnerIOS" */;
+			buildPhases = (
+				000000000000000000000801 /* Sources */,
+				000000000000000000000501 /* Frameworks */,
+				000000000000000000000901 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HausKaufenRechnerIOS;
+			productName = HausKaufenRechnerIOS;
+			productReference = 000000000000000000000212 /* HausKaufenRechnerIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000402 /* HausKaufenRechnerIOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000702 /* Build configuration list for PBXNativeTarget "HausKaufenRechnerIOSTests" */;
+			buildPhases = (
+				000000000000000000000802 /* Sources */,
+				000000000000000000000502 /* Frameworks */,
+				000000000000000000000902 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000302 /* PBXTargetDependency */,
+			);
+			name = HausKaufenRechnerIOSTests;
+			productName = HausKaufenRechnerIOSTests;
+			productReference = 000000000000000000000213 /* HausKaufenRechnerIOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					000000000000000000000401 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					000000000000000000000402 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 000000000000000000000401;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000700 /* Build configuration list for PBXProject "HausKaufenRechnerIOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000600;
+			productRefGroup = 000000000000000000000603 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000401 /* HausKaufenRechnerIOS */,
+				000000000000000000000402 /* HausKaufenRechnerIOSTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000901 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000110 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000902 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000801 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000101 /* HausKaufenRechnerIOSApp.swift in Sources */,
+				000000000000000000000102 /* AppView.swift in Sources */,
+				000000000000000000000103 /* AppTheme.swift in Sources */,
+				000000000000000000000104 /* HapticClient.swift in Sources */,
+				000000000000000000000105 /* CalculatorModels.swift in Sources */,
+				000000000000000000000106 /* InvestmentCalculator.swift in Sources */,
+				000000000000000000000107 /* RentEstimate.swift in Sources */,
+				000000000000000000000108 /* InputFlow.swift in Sources */,
+				000000000000000000000109 /* GuidedInputView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000802 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000111 /* InvestmentCalculatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000302 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000401 /* HausKaufenRechnerIOS */;
+			targetProxy = 000000000000000000000301 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000711 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000712 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000713 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Haus Kaufen";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = de.mbeckm.HausKaufenRechnerIOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000714 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Haus Kaufen";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = de.mbeckm.HausKaufenRechnerIOS;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		000000000000000000000715 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = de.mbeckm.HausKaufenRechnerIOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HausKaufenRechnerIOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HausKaufenRechnerIOS";
+			};
+			name = Debug;
+		};
+		000000000000000000000716 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = de.mbeckm.HausKaufenRechnerIOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HausKaufenRechnerIOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HausKaufenRechnerIOS";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000700 /* Build configuration list for PBXProject "HausKaufenRechnerIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000711 /* Debug */,
+				000000000000000000000712 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000701 /* Build configuration list for PBXNativeTarget "HausKaufenRechnerIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000713 /* Debug */,
+				000000000000000000000714 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000702 /* Build configuration list for PBXNativeTarget "HausKaufenRechnerIOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000715 /* Debug */,
+				000000000000000000000716 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
